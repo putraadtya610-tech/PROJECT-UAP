@@ -1,0 +1,20 @@
+Random Forest
+                 precision    recall  f1-score   support
+
+Tidak terlambat       0.88      0.68      0.76     16455
+      Terlambat       0.28      0.58      0.37      3545
+
+       accuracy                           0.66     20000
+      macro avg       0.58      0.63      0.57     20000
+   weighted avg       0.77      0.66      0.70     20000
+
+
+XGBoost
+                 precision    recall  f1-score   support
+
+Tidak terlambat       0.89      0.64      0.74     16455
+      Terlambat       0.27      0.62      0.38      3545
+
+       accuracy                           0.64     20000
+      macro avg       0.58      0.63      0.56     20000
+   weighted avg       0.78      0.64      0.68     20000

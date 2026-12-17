@@ -1,0 +1,3 @@
+Model,Metrik CV,Baseline CV,Tuned CV,Varian terpilih
+Random Forest,f1,0.3707352527497177,0.3808035269937862,Tuned
+XGBoost,f1,0.3832990339170846,0.3860555309042059,Tuned

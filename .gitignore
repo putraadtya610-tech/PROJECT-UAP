@@ -1,0 +1,10 @@
+.venv*/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+dataset/
+*.zip
+notebook/output/
+output/
+.env
+.streamlit/secrets.toml

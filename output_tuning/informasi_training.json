@@ -1,0 +1,61 @@
+{
+  "dataset": "US DOT Flight Delays and Cancellations 2015",
+  "source": "https://www.kaggle.com/datasets/usdot/flight-delays",
+  "raw_rows": 5819079,
+  "raw_columns": 31,
+  "eligible_rows": 5729195,
+  "experiment_rows": 100000,
+  "train_rows": 80000,
+  "test_rows": 20000,
+  "features": [
+    "MONTH",
+    "DAY",
+    "DAY_OF_WEEK",
+    "AIRLINE",
+    "ORIGIN_AIRPORT",
+    "DESTINATION_AIRPORT",
+    "SCHEDULED_TIME",
+    "DISTANCE",
+    "SCHEDULED_DEP_HOUR",
+    "SCHEDULED_DEP_MINUTE",
+    "SCHEDULED_ARR_HOUR"
+  ],
+  "target": "DEPARTURE_DELAY > 15",
+  "random_state": 42,
+  "cv_folds": 3,
+  "tuning_iterations": 8,
+  "primary_metric": "f1",
+  "selected_variants": {
+    "Random Forest": "Tuned",
+    "XGBoost": "Tuned"
+  },
+  "best_tuned_params": {
+    "Random Forest": {
+      "model__n_estimators": 300,
+      "model__min_samples_split": 10,
+      "model__min_samples_leaf": 5,
+      "model__max_features": 0.1,
+      "model__max_depth": 30,
+      "model__class_weight": "balanced"
+    },
+    "XGBoost": {
+      "model__subsample": 0.8,
+      "model__scale_pos_weight": 4.6425447876992525,
+      "model__reg_lambda": 5,
+      "model__n_estimators": 150,
+      "model__min_child_weight": 3,
+      "model__max_depth": 6,
+      "model__learning_rate": 0.1,
+      "model__colsample_bytree": 1.0
+    }
+  },
+  "installed_versions": {
+    "python": "3.12.10",
+    "scikit-learn": "1.10.0",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1"
+  }
+}
